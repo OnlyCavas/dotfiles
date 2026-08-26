@@ -1,0 +1,25 @@
+{
+  "logo": {
+    "source": "artix",
+    "padding": { "top": 1, "right": 3 }
+  },
+  "display": {
+    "separator": "  ",
+    "key": { "width": 10 }
+  },
+  "modules": [
+    "break",
+    { "type": "title", "format": "{user-name}@lostriver" },
+    "break",
+    { "type": "os",       "key": "", "keyColor": "blue" },
+    { "type": "kernel",   "key": "", "keyColor": "blue" },
+    { "type": "uptime",   "key": "", "keyColor": "blue" },
+    { "type": "packages", "key": "", "keyColor": "magenta" },
+    { "type": "shell",    "key": "", "keyColor": "magenta" },
+    { "type": "wm",       "key": "", "keyColor": "magenta" },
+    { "type": "memory",   "key": "", "keyColor": "green", "format": "{used} / {total}" },
+    { "type": "disk",     "key": "", "keyColor": "green", "format": "{size-used} / {size-total}" },
+    "break",
+    { "type": "colors", "symbol": "circle" }
+  ]
+}
