@@ -17,4 +17,4 @@ export PATH="$HOME/go/bin:$PATH"
 export QML_IMPORT_PATH="/home/cavas/development/probe/quickshell/build/qml_modules"
 
 # BAT THEME
-export BAT_THEME="rose-pine"
+export BAT_THEME="base16"

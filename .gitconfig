@@ -1,0 +1,39 @@
+[alias]
+    lg = log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all
+
+    st = status -sb
+
+    cm = commit -m
+    ca = commit -am
+    amend = commit --amend --no-edit
+
+    co = checkout
+    br = branch
+    df = diff
+
+    save = stash push -m
+    pop = stash pop
+
+    bl = blame -w -M
+
+[core]
+	pager = delta
+
+[interactive]
+	diffFilter = delta --color-only
+
+[merge]
+	conflictstyle = merge
+
+[delta]
+    syntax-theme = rose-pine
+    minus-style = syntax "#44273a"
+    minus-emph-style = syntax "#632d3a"
+    plus-style = syntax "#29314a"
+    plus-emph-style = syntax "#3e5870"
+    file-style = "#e0def4" bold
+    file-decoration-style = "#908caa"
+    commit-decoration-style = "#c4a7e7" box
+
+[color]
+	ui = auto
