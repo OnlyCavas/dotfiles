@@ -1,0 +1,15 @@
+[[session]]
+name = "config"
+path = "~/.config"
+startup_command = "v"
+
+[[session]]
+name = "development"
+path = "~/development"
+startup_command = "v ."
+
+
+[[session]]
+name = "sesh config"
+path = "~/.config/sesh"
+startup_command = "v sesh.toml"
