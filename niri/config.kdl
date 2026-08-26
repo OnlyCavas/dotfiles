@@ -1,0 +1,17 @@
+include "defaults.kdl"
+include "inputs.kdl"
+include "outputs.kdl"
+include "layout.kdl"
+include "rules.kdl"
+include "binds.kdl"
+
+spawn-sh-at-startup "awww-daemon"
+spawn-sh-at-startup "$HOME/.config/niri/scripts/niri-floating.sh"
+spawn-at-startup "quickshell"
+
+blur {
+    passes 5
+    offset 7
+    noise 0.0
+    saturation 2.0
+}

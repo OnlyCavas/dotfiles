@@ -1,0 +1,30 @@
+input {
+  keyboard {
+    repeat-delay 150
+    repeat-rate 50
+
+    xkb {
+      layout "pt"
+    }
+
+    numlock
+  }
+
+  touchpad {
+      tap
+      natural-scroll
+    }
+
+  focus-follows-mouse max-scroll-amount="0%"
+}
+
+gestures {
+  hot-corners {
+    off
+  }
+}
+
+cursor {
+    hide-when-typing
+    hide-after-inactive-ms 1000
+}
