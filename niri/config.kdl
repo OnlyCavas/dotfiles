@@ -15,3 +15,15 @@ blur {
     noise 0.0
     saturation 2.0
 }
+
+animations {
+    workspace-switch {
+        duration-ms 200
+        curve "ease-out-cubic"
+    }
+
+    horizontal-view-movement {
+      duration-ms 200
+      curve "ease-out-cubic"
+    }
+}
