@@ -1,0 +1,5 @@
+vim.api.nvim_set_hl(0, 'TodoBg', { bg = '#2e1065', fg = '#c4b5fd', bold = true })
+vim.api.nvim_set_hl(0, 'FixmeBg', { bg = '#4c1d1d', fg = '#fca5a5', bold = true })
+vim.api.nvim_set_hl(0, 'NoteBg', { bg = '#1e293b', fg = '#93c5fd', bold = true })
+vim.api.nvim_set_hl(0, 'HackBg', { bg = '#422006', fg = '#fcd34d', bold = true })
+vim.api.nvim_set_hl(0, 'WarnBg', { bg = '#431407', fg = '#fdba74', bold = true })
